@@ -1,0 +1,4 @@
+Hello world, this is a Spark test!
+Python is great for data analysis.
+I love big data! Spark, Hadoop, Python.
+Numbers 1234 and symbols # $ % are included.
